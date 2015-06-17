@@ -13,4 +13,4 @@ I had a special need to install Jenkins on SUSE, so I used zypper.
 # sudo zypper addrepo http://pkg.jenkins-ci.org/opensuse/ jenkins
 # zypper install jenkins
 </pre>
-http://pkg.jenkins-ci.org/opensuse/
+See http://pkg.jenkins-ci.org/opensuse/.
