@@ -7,3 +7,10 @@ jenkins on
 </pre>
 
 A great tutorial for installing Jenkins and getting started is this one [Jenkins: Continuous Integration (CI) or periodic build and regression test](http://www.yolinux.com/TUTORIALS/Jenkins.html).
+
+I had a special need to install Jenkins on SUSE, so I used zypper.
+<pre>
+# sudo zypper addrepo http://pkg.jenkins-ci.org/opensuse/ jenkins
+# zypper install jenkins
+</pre>
+http://pkg.jenkins-ci.org/opensuse/
