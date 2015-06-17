@@ -5,3 +5,5 @@ In both the test and production Jenkins environment, it is more efficient to hav
 # chkconfig jenkins
 jenkins on
 </pre>
+
+A great tutorial for installing Jenkins and getting started is this one: http://www.yolinux.com/TUTORIALS/Jenkins.html.
